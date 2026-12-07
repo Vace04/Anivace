@@ -38,6 +38,27 @@ Anivace is a lightweight, gamer-friendly desktop animation utility for Windows. 
 
 > **Beta software:** Anivace v1.6 is in development. Bugs and compatibility issues are possible. The installer is not currently code-signed, so Windows may display a warning. Only run software from sources you trust.
 
+## Verify your download
+
+The Windows installer downloaded from itch.io was verified against the installer scanned on VirusTotal.
+
+**File:** `Anivace_v1_6_Setup.exe`
+
+**SHA-256:**
+```text
+c17d4899fce65721310c7d0f4ab8cd71888d13da2bdda01d2c586857963e89f1
+```
+
+On Windows, run:
+
+```powershell
+Get-FileHash "C:\path\to\Anivace_v1_6_Setup.exe" -Algorithm SHA256
+```
+
+The hash must match exactly. [VirusTotal installer report](https://www.virustotal.com/gui/file/c17d4899fce65721310c7d0f4ab8cd71888d13da2bdda01d2c586857963e89f1).
+
+At the time of the check, VirusTotal reported **0/44** engine detections for the installer. This is not a guarantee of safety; antivirus results can change. The installed application executable had **1/58** detections, from Bkav Pro, which has not yet been confirmed as a false positive.
+
 ## Requirements
 
 - Windows 10 or Windows 11
