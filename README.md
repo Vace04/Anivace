@@ -1,5 +1,7 @@
 # Anivace 💜
 
+[![Version](https://img.shields.io/badge/version-v1.6.0--beta-9b59e8)](https://github.com/Vace04/Anivace/releases/tag/v1.6.0)
+
 **Bring Your Desktop to Life**
 
 Anivace is a lightweight, gamer-friendly desktop animation utility for Windows. Add animated GIF overlays, customize their appearance, and keep animations out of the way while gaming.
