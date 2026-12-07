@@ -1,0 +1,44 @@
+name: "✨ Feature request"
+description: "Suggest an improvement for Anivace"
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping shape Anivace! Please keep requests focused on one feature at a time.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "I want to... but currently..."
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Describe your idea
+      placeholder: "It would be useful if Anivace could..."
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Related area
+      options:
+        - Desktop overlays
+        - Animation controls
+        - Gaming Mode / performance
+        - Saved layouts
+        - Startup / system tray
+        - Interface / accessibility
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or examples (optional)
+      description: "Links or screenshots are welcome if you have permission to share them."
+    validations:
+      required: false
