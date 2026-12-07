@@ -49,13 +49,33 @@ The Windows installer downloaded from itch.io was verified against the installer
 c17d4899fce65721310c7d0f4ab8cd71888d13da2bdda01d2c586857963e89f1
 ```
 
-On Windows, run:
+**How to check your download on Windows**
+
+1. Download `Anivace_v1_6_Setup.exe` and leave it in your **Downloads** folder.
+2. Open **PowerShell** (no administrator permission needed).
+3. Copy and paste this command, then press **Enter**:
 
 ```powershell
-Get-FileHash "C:\path\to\Anivace_v1_6_Setup.exe" -Algorithm SHA256
+Get-FileHash "$env:USERPROFILE\Downloads\Anivace_v1_6_Setup.exe" -Algorithm SHA256
 ```
 
-The hash must match exactly. [VirusTotal installer report](https://www.virustotal.com/gui/file/c17d4899fce65721310c7d0f4ab8cd71888d13da2bdda01d2c586857963e89f1).
+4. Look for the long value under **Hash**. It should be **exactly**:
+
+```text
+c17d4899fce65721310c7d0f4ab8cd71888d13da2bdda01d2c586857963e89f1
+```
+
+**If PowerShell says the file cannot be found:** The installer may have a different filename or be saved elsewhere. In File Explorer, locate the downloaded installer, then hold **Shift**, right-click the file, and select **Copy as path**. Run `Get-FileHash`, paste that full path in quotation marks, and add `-Algorithm SHA256`. For example:
+
+```powershell
+Get-FileHash "D:\My Downloads\Anivace_v1_6_Setup.exe" -Algorithm SHA256
+```
+
+(The `D:\My Downloads\...` path above is an example, not a path to copy unchanged.)
+
+**If the hash doesn't match:** Don't run the installer. Re-download it from the official itch.io page and check again. A matching hash confirms that the downloaded file matches the file we checked, but it does not guarantee that the software is secure.
+
+[View the VirusTotal installer report](https://www.virustotal.com/gui/file/c17d4899fce65721310c7d0f4ab8cd71888d13da2bdda01d2c586857963e89f1).
 
 At the time of the check, VirusTotal reported **0/44** engine detections for the installer. This is not a guarantee of safety; antivirus results can change. The installed application executable had **1/58** detections, from Bkav Pro, which has not yet been confirmed as a false positive.
 
