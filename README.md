@@ -17,6 +17,16 @@ Anivace is a lightweight, gamer-friendly desktop animation utility for Windows. 
 - **System tray** — keep Anivace running without the main window open.
 - **Start with Windows** — optional automatic startup.
 
+## Screenshots
+
+**Main interface**
+
+![Anivace v1.6 main interface](anivace-interface.png)
+
+**Animation preview and desktop overlay**
+
+![Anivace v1.6 showing an AV animation overlay](anivace-overlays.png)
+
 ## Download & install
 
 1. Visit the [Anivace itch.io page](https://anivace0.itch.io/anivace-16).
