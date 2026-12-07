@@ -1,0 +1,71 @@
+name: "🐛 Bug report"
+description: "Report a problem with Anivace"
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Anivace! Please don't include personal information or sensitive file paths.
+  - type: input
+    id: version
+    attributes:
+      label: Anivace version
+      description: "For example, v1.6.0 beta"
+      placeholder: "v1.6.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected feature
+      options:
+        - Desktop animation overlays
+        - Animation controls
+        - Click-through mode
+        - Saved layouts
+        - Gaming Mode
+        - System tray / Windows startup
+        - Installer / uninstall
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: "What did you do before the problem occurred?"
+      placeholder: |
+        1. Open Anivace
+        2. Import a GIF
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: "What should have happened?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: "What happened instead?"
+    validations:
+      required: true
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots or additional details (optional)
+      description: "Drag in screenshots if helpful. Hide usernames, file paths, and private information."
+    validations:
+      required: false
