@@ -4,7 +4,9 @@
 
 **Bring Your Desktop to Life**
 
-Anivace is a lightweight, gamer-friendly desktop animation utility for Windows. Add animated GIF overlays, customize their appearance, and keep animations out of the way while gaming.
+Anivace is a free Windows 10 and Windows 11 desktop GIF overlay application that lets you display animated GIFs on your screen. Place and resize GIF overlays, adjust transparency and playback speed, and use click-through mode to interact with windows behind them. Save layouts and automatically hide or pause animations while gaming.
+
+Looking for a **GIF overlay for Windows**, a way to **display GIFs on your desktop**, or a lightweight **animated desktop overlay tool**? Anivace is built for movable, customizable GIF overlays rather than replacing your entire wallpaper.
 
 [**Download Anivace v1.6 Free Beta on itch.io**](https://anivace0.itch.io/anivace-16)
 
